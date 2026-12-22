@@ -2,6 +2,10 @@
 private/
 วิธีอัปเดต-Portfolio-Resume.txt
 
+# บันทึกงาน / คำสั่งสำหรับ Claude (มี path และรายชื่อโฟลเดอร์ต้นทางในเครื่อง)
+CLAUDE.md
+WORKLOG.md
+
 # ไฟล์ระบบ
 Thumbs.db
 desktop.ini
