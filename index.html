@@ -42,7 +42,7 @@
   <header class="sticky top-0 z-40 border-b border-white/5 bg-ink-950/75 backdrop-blur-xl">
     <nav class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5" aria-label="เมนูหลัก">
       <a href="#top" class="flex items-center gap-3 text-white">
-        <span class="brand-mark" data-profile="initials">YN</span>
+        <span id="brand-mark" class="brand-mark" data-profile="initials">SS</span>
         <span class="hidden text-sm font-medium sm:block" data-profile="nameEn">Your Name</span>
       </a>
       <div class="hidden items-center gap-8 text-sm text-slate-400 md:flex">
@@ -78,18 +78,9 @@
           </div>
         </div>
 
-        <div class="hero-visual">
-          <figure class="portrait">
-            <img id="profile-photo" src="assets/profile.jpg" alt="Sutin Sukjaroen" width="800" height="800" fetchpriority="high">
-            <figcaption>
-              <span class="portrait-name" data-profile="nameEn">Sutin Sukjaroen</span>
-              <span class="portrait-role" data-profile="role">Full-Stack Developer</span>
-            </figcaption>
-          </figure>
-          <div class="terminal terminal-float" role="img" aria-label="สรุปจำนวนผลงานและเทคโนโลยีที่ใช้">
-            <div class="terminal-bar" aria-hidden="true"><i></i><i></i><i></i><span>~/portfolio — zsh</span></div>
-            <div id="terminal-body" class="terminal-body" aria-hidden="true"></div>
-          </div>
+        <div class="terminal" role="img" aria-label="สรุปจำนวนผลงานและเทคโนโลยีที่ใช้">
+          <div class="terminal-bar" aria-hidden="true"><i></i><i></i><i></i><span>~/portfolio — zsh</span></div>
+          <div id="terminal-body" class="terminal-body" aria-hidden="true"></div>
         </div>
       </div>
 
@@ -170,7 +161,7 @@
 
   <footer class="border-t border-white/5">
     <div class="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-8 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
-      <p>© <span id="footer-year"></span> <span data-profile="name"></span> · ชื่อองค์กรและข้อมูลภายในถูกปิดเพื่อรักษาความลับ</p>
+      <p>© <span id="footer-year"></span> <span data-profile="name"></span><span id="footer-email-wrap"> · <a id="footer-email" class="footer-link" href="mailto:golfsutin@gmail.com">golfsutin@gmail.com</a></span> · ชื่อองค์กรและข้อมูลภายในถูกปิดเพื่อรักษาความลับ</p>
       <p class="font-mono">HTML · Tailwind CSS · Vanilla JS · GitHub Pages</p>
     </div>
   </footer>

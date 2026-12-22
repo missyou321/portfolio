@@ -90,15 +90,19 @@
       $('#hero-headline').innerHTML = `${esc(p.headline[0])}<br><span class="text-gradient">${esc(p.headline[1] || '')}</span>`;
     }
     document.title = `${p.nameEn || p.name} · Portfolio — Web & Desktop Systems`;
-    const photo = $('#profile-photo');
+    // รูปโปรไฟล์แสดงเป็นไอคอนเล็กข้างชื่อบนเมนู (ไม่มีรูป = แสดงตัวย่อชื่อ)
     if (p.photo) {
-      photo.src = p.photo;
-      photo.alt = p.nameEn || p.name;
-    } else {
-      photo.closest('.portrait').remove();
-      $('.hero-visual').classList.add('no-photo');
+      const mark = $('#brand-mark');
+      mark.classList.add('has-photo');
+      mark.innerHTML = `<img src="${esc(p.photo)}" alt="${esc(p.nameEn || p.name)}" width="72" height="72">`;
     }
     $('#footer-year').textContent = new Date().getFullYear();
+    if (p.email) {
+      $('#footer-email').href = `mailto:${p.email}`;
+      $('#footer-email').textContent = p.email;
+    } else {
+      $('#footer-email-wrap').remove();
+    }
   }
 
   function renderStats() {
