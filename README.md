@@ -10,11 +10,13 @@ portfolio-github-pages/
 ├── index.html                 โครงหน้าเว็บ
 ├── style.css                  สไตล์คอมโพเนนต์ + หน้าพิมพ์ A4 (Print / Save as PDF)
 ├── .nojekyll                  ให้ GitHub Pages เสิร์ฟไฟล์ตามจริง
+├── HOW-TO-UPDATE.md           ★ วิธีเพิ่มผลงาน / เอาขึ้น GitHub / Export Resume (ภาษาไทย ทีละขั้น)
 ├── tools/gen-placeholders.js  สร้างภาพ placeholder จาก data.js (ใช้ตอนเพิ่มโปรเจกต์)
+├── private/                   Resume (เก็บในเครื่องเท่านั้น — อยู่ใน .gitignore ไม่ขึ้น GitHub)
 └── assets/
     ├── favicon.svg
     ├── js/
-    │   ├── data.js            ★ ข้อมูลทั้งหมด (โปรไฟล์ ความเชี่ยวชาญ โปรเจกต์) แก้ที่นี่ที่เดียว
+    │   ├── data.js            ★ ข้อมูลทั้งหมด (โปรไฟล์ ความเชี่ยวชาญ โปรเจกต์ + resumeHighlights) ใช้ร่วมกับ Resume
     │   └── app.js             render, filter, ค้นหา, modal, print
     ├── placeholders/          ภาพ placeholder (SVG) ของแต่ละโปรเจกต์
     └── screenshots/           วางภาพหน้าจอจริงที่นี่ (อ่าน README ข้างใน)

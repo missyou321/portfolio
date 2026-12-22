@@ -1,0 +1,7 @@
+# ไฟล์ส่วนตัว (Resume มีเบอร์โทร/ที่อยู่) — เก็บไว้ในเครื่องเท่านั้น ไม่อัปขึ้น GitHub
+private/
+
+# ไฟล์ระบบ
+Thumbs.db
+desktop.ini
+.DS_Store

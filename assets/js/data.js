@@ -78,6 +78,22 @@ window.PORTFOLIO = {
   ],
 
   /*
+   * ผลงานเด่นที่แสดงในหัวข้อ "Selected Projects" ของ Resume (private/resume.html)
+   * - id ต้องตรงกับ id ใน projects ด้านล่าง (ไอคอน Web/Desktop และป้าย Online ดึงจากโปรเจกต์นั้นอัตโนมัติ)
+   * - name ใช้ชื่อสั้น ไม่เกิน ~1 บรรทัด, stack 3–4 รายการ
+   * - ใส่ได้สูงสุด 6 รายการ เพื่อให้ Resume พอดี A4 หน้าเดียว (เกินจะตัดทิ้งและเตือนใน console)
+   * - ตัวเลข "23 ระบบ" ใน Resume นับจากจำนวน projects อัตโนมัติ
+   */
+  resumeHighlights: [
+    { id: 'e-supply', name: 'ระบบคลังพัสดุและเวชภัณฑ์', stack: ['PHP', 'SQL Server', 'HOSxP', 'Socket.IO'] },
+    { id: 'cashier', name: 'ระบบการเงินและแคชเชียร์', stack: ['Delphi', 'UniDAC', 'FastReport', 'HOSxP'] },
+    { id: 'mansion', name: 'ระบบบริหารห้องพัก', stack: ['Node.js', 'Express', 'SQL Server'] },
+    { id: 'opd-card', name: 'e-OPD Card ประวัติผู้ป่วยนอก', stack: ['Node.js', 'Fastify', 'HOSxP', 'JWT'] },
+    { id: 'hospital-web', name: 'เว็บไซต์โรงพยาบาล + CMS', stack: ['React', 'Vite', 'Express', 'JWT'] },
+    { id: 'revenue-dashboard', name: 'Dashboard รายได้ผู้บริหาร', stack: ['PHP', 'Highcharts', 'SQL Server'], icon: 'fa-chart-line' }
+  ],
+
+  /*
    * category: 'web' | 'desktop'
    * status:   'online' (เปิดใช้งานผ่านอินเทอร์เน็ต) | 'internal' (ใช้งานภายในองค์กร)
    * mock:     รูปแบบภาพ placeholder (ไม่มีผลเมื่อใส่ image จริงแล้ว)
