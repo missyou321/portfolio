@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio · Web & Desktop Systems</title>
+  <meta name="description" content="ผลงานพัฒนาระบบ Web Application และโปรแกรม Windows Desktop สำหรับองค์กร: ระบบโรงพยาบาล การเงินและใบกำกับภาษี คลังเวชภัณฑ์ และ Dashboard ผู้บริหาร">
+  <meta name="theme-color" content="#07090e">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Portfolio · Web & Desktop Systems">
+  <meta property="og:description" content="ผลงานพัฒนาระบบ Web Application และ Windows Desktop สำหรับองค์กร">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+
+  <!-- Tailwind CSS v4 (CDN, ไม่ต้อง build) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: "IBM Plex Sans Thai", "Noto Sans Thai", ui-sans-serif, system-ui, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --color-ink-950: #07090e;
+      --color-ink-900: #0b0e15;
+      --color-ink-800: #131824;
+      --color-brand-300: #7dd3fc;
+      --color-brand-400: #38bdf8;
+      --color-gold-300: #fcd34d;
+    }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen bg-ink-950 font-sans text-slate-300 antialiased">
+  <a href="#projects" class="skip-link">ข้ามไปยังผลงาน</a>
+  <div class="bg-decor" aria-hidden="true"></div>
+
+  <!-- ───────────── Navigation ───────────── -->
+  <header class="sticky top-0 z-40 border-b border-white/5 bg-ink-950/75 backdrop-blur-xl">
+    <nav class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5" aria-label="เมนูหลัก">
+      <a href="#top" class="flex items-center gap-3 text-white">
+        <span class="brand-mark" data-profile="initials">YN</span>
+        <span class="hidden text-sm font-medium sm:block" data-profile="nameEn">Your Name</span>
+      </a>
+      <div class="hidden items-center gap-8 text-sm text-slate-400 md:flex">
+        <a class="nav-link" href="#expertise">ความเชี่ยวชาญ</a>
+        <a class="nav-link" href="#stack">เทคโนโลยี</a>
+        <a class="nav-link" href="#projects">ผลงาน</a>
+        <a class="nav-link" href="#contact">ติดต่อ</a>
+      </div>
+      <button type="button" class="btn-ghost btn-sm" data-print title="พิมพ์หรือบันทึกเป็น PDF (ตามตัวกรองที่เลือก)">
+        <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        <span>Print / PDF</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ───────────── Hero ───────────── -->
+    <section class="mx-auto max-w-6xl px-5 pb-20 pt-16 sm:pt-24" aria-labelledby="hero-headline">
+      <div class="grid items-center gap-12 lg:grid-cols-[1.3fr_1fr]">
+        <div>
+          <p class="eyebrow-pill"><span class="dot" aria-hidden="true"></span><span data-profile="role">Full-Stack Developer</span></p>
+          <h1 id="hero-headline" class="mt-7 text-4xl font-semibold leading-[1.3] tracking-tight text-white sm:text-5xl lg:text-[3.6rem]">
+            ระบบงานจริง<br><span class="text-gradient">ที่องค์กรใช้ทุกวัน</span>
+          </h1>
+          <p class="mt-6 max-w-xl text-base leading-[1.9] text-slate-400 sm:text-lg" data-profile="summary"></p>
+          <p class="mt-4 font-mono text-xs tracking-wide text-slate-500" data-profile="roleDetail"></p>
+          <div class="mt-9 flex flex-wrap gap-3">
+            <a href="#projects" class="btn-primary">
+              ดูผลงานทั้งหมด
+              <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn-ghost">ติดต่อ</a>
+          </div>
+        </div>
+
+        <div class="terminal" role="img" aria-label="สรุปจำนวนผลงานและเทคโนโลยีที่ใช้">
+          <div class="terminal-bar" aria-hidden="true"><i></i><i></i><i></i><span>~/portfolio — zsh</span></div>
+          <div id="terminal-body" class="terminal-body" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <dl id="hero-stats" class="mt-16 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/10 lg:grid-cols-4"></dl>
+    </section>
+
+    <!-- ───────────── Expertise ───────────── -->
+    <section id="expertise" class="section" aria-labelledby="expertise-title">
+      <div class="mx-auto max-w-6xl px-5">
+        <div class="section-head">
+          <p class="eyebrow">01 · Expertise</p>
+          <h2 id="expertise-title">ความเชี่ยวชาญหลัก</h2>
+          <p class="lead">งานส่วนใหญ่เป็นระบบที่เจ้าหน้าที่หน้างานใช้ทุกวัน จึงต้องเร็ว ถูกต้อง และตรวจสอบย้อนหลังได้</p>
+        </div>
+        <div id="expertise-grid" class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"></div>
+      </div>
+    </section>
+
+    <!-- ───────────── Tech stack ───────────── -->
+    <section id="stack" class="section" aria-labelledby="stack-title">
+      <div class="mx-auto max-w-6xl px-5">
+        <div class="section-head">
+          <p class="eyebrow">02 · Tech Stack</p>
+          <h2 id="stack-title">เทคโนโลยีที่ใช้ในงานจริง</h2>
+          <p class="lead">ตัวเลขคือจำนวนโปรเจกต์ที่ใช้เทคโนโลยีนั้น คลิกเพื่อดูโปรเจกต์ที่เกี่ยวข้อง</p>
+        </div>
+        <div id="stack-groups" class="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+    </section>
+
+    <!-- ───────────── Projects ───────────── -->
+    <section id="projects" class="section scroll-mt-16" aria-labelledby="projects-title">
+      <div class="mx-auto max-w-6xl px-5">
+        <div class="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+          <div class="section-head">
+            <p class="eyebrow">03 · Projects</p>
+            <h2 id="projects-title">ผลงานที่คัดเลือก</h2>
+            <p class="lead">ระบบทั้งหมดพัฒนาและใช้งานในองค์กรจริง ชื่อองค์กรและข้อมูลภายในถูกปิดไว้</p>
+          </div>
+          <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
+            <div class="filter-group" role="group" aria-label="กรองตามประเภทโปรเจกต์">
+              <button type="button" data-filter="all" aria-pressed="true">ทั้งหมด <span data-count="all"></span></button>
+              <button type="button" data-filter="web" aria-pressed="false">Web App <span data-count="web"></span></button>
+              <button type="button" data-filter="desktop" aria-pressed="false">Desktop App <span data-count="desktop"></span></button>
+            </div>
+            <label class="search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input id="search" type="search" placeholder="ค้นหาชื่อ ฟีเจอร์ หรือเทคโนโลยี" aria-label="ค้นหาโปรเจกต์" autocomplete="off">
+            </label>
+          </div>
+        </div>
+
+        <p id="result-info" class="mt-8 text-sm text-slate-500" aria-live="polite"></p>
+        <div id="project-grid" class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
+        <div id="empty-state" class="empty-state" hidden>
+          <p>ไม่พบโปรเจกต์ที่ตรงกับคำค้น</p>
+          <button type="button" id="clear-search" class="btn-ghost btn-sm mt-4">ล้างการค้นหา</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Contact ───────────── -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="mx-auto max-w-6xl px-5">
+        <div class="contact-card">
+          <div class="grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:items-center">
+            <div>
+              <p class="eyebrow">04 · Contact</p>
+              <h2 id="contact-title" class="mt-3 text-3xl font-semibold leading-snug text-white sm:text-4xl">สนใจร่วมงาน<br>หรืออยากเห็นระบบตัวจริง?</h2>
+              <p class="mt-5 max-w-lg leading-[1.9] text-slate-400" data-profile="contactNote"></p>
+            </div>
+            <div id="contact-list" class="grid gap-3"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/5">
+    <div class="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-8 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+      <p>© <span id="footer-year"></span> <span data-profile="name"></span> · ชื่อองค์กรและข้อมูลภายในถูกปิดเพื่อรักษาความลับ</p>
+      <p class="font-mono">HTML · Tailwind CSS · Vanilla JS · GitHub Pages</p>
+    </div>
+  </footer>
+
+  <!-- ───────────── Project modal ───────────── -->
+  <dialog id="project-modal" class="modal" aria-labelledby="modal-title">
+    <div id="modal-shell" class="modal-shell">
+      <header class="modal-head">
+        <div id="modal-badges" class="flex flex-wrap items-center gap-2"></div>
+        <div class="flex items-center gap-1">
+          <span id="modal-pos" class="mr-2 hidden font-mono text-xs text-slate-500 sm:inline"></span>
+          <button type="button" class="icon-btn" data-nav="prev" aria-label="โปรเจกต์ก่อนหน้า" title="ก่อนหน้า (←)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button type="button" class="icon-btn" data-nav="next" aria-label="โปรเจกต์ถัดไป" title="ถัดไป (→)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+          <button type="button" class="icon-btn" data-print-one aria-label="พิมพ์หรือบันทึก PDF เฉพาะโปรเจกต์นี้" title="Print / PDF โปรเจกต์นี้">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          </button>
+          <button type="button" class="icon-btn" data-close aria-label="ปิดหน้าต่าง" title="ปิด (Esc)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+      </header>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </dialog>
+
+  <!-- เอกสารสำหรับ Print / Save as PDF (สร้างจาก data.js อัตโนมัติ แสดงเฉพาะตอนพิมพ์) -->
+  <div id="print-view" aria-hidden="true"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
