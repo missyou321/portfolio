@@ -90,6 +90,14 @@
       $('#hero-headline').innerHTML = `${esc(p.headline[0])}<br><span class="text-gradient">${esc(p.headline[1] || '')}</span>`;
     }
     document.title = `${p.nameEn || p.name} · Portfolio — Web & Desktop Systems`;
+    const photo = $('#profile-photo');
+    if (p.photo) {
+      photo.src = p.photo;
+      photo.alt = p.nameEn || p.name;
+    } else {
+      photo.closest('.portrait').remove();
+      $('.hero-visual').classList.add('no-photo');
+    }
     $('#footer-year').textContent = new Date().getFullYear();
   }
 
@@ -413,9 +421,12 @@
 
     $('#print-view').innerHTML = `
       <header class="pv-header">
-        <div>
-          <h1>${esc(p.name)}${p.nameEn && p.nameEn !== p.name ? ` <span>${esc(p.nameEn)}</span>` : ''}</h1>
-          <p class="pv-role">${esc(p.role)} · ${esc(p.roleDetail)}</p>
+        <div class="pv-id">
+          ${p.photo ? `<img class="pv-photo" src="${esc(p.photo)}" alt="">` : ''}
+          <div>
+            <h1>${esc(p.name)}${p.nameEn && p.nameEn !== p.name ? ` <span>${esc(p.nameEn)}</span>` : ''}</h1>
+            <p class="pv-role">${esc(p.role)} · ${esc(p.roleDetail)}</p>
+          </div>
         </div>
         <p class="pv-contact">${contact}</p>
       </header>

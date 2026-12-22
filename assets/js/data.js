@@ -22,7 +22,8 @@ window.PORTFOLIO = {
       'เชื่อมต่อระบบ HIS โรงพยาบาล งานการเงินและใบกำกับภาษี คลังเวชภัณฑ์ และ Dashboard สำหรับผู้บริหาร ' +
       'โดยเน้นระบบที่ผู้ใช้หน้างานใช้ได้จริงทุกวัน',
     location: 'Thailand',
-    email: 'you@example.com',
+    photo: 'assets/profile.jpg',
+    email: 'golfsutin@gmail.com',
     github: 'https://github.com/missyou321',
     line: '',
     phone: '',
