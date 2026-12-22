@@ -11,9 +11,9 @@
  */
 window.PORTFOLIO = {
   profile: {
-    name: 'ชื่อ นามสกุล',
-    nameEn: 'Your Name',
-    initials: 'YN',
+    name: 'Sutin Sukjaroen',
+    nameEn: 'Sutin Sukjaroen',
+    initials: 'SS',
     role: 'Full-Stack Developer',
     roleDetail: 'Web Application · Windows Desktop · Hospital Information Systems',
     headline: ['ระบบงานจริง', 'ที่องค์กรใช้ทุกวัน'],
